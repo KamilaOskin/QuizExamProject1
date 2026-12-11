@@ -1,0 +1,6 @@
+SINGLE|Q1|Which keyword is used to inherit a class in Java?|2|extends~implements~import~package|extends|v1
+MULTI|Q2|Which of these are Java primitive types?|2|int~String~boolean~double|int~boolean~double|v1
+TRUE_FALSE|Q3|An interface can contain abstract method declarations|1|True~False|true|v1
+SINGLE|Q4|Which collection does not allow duplicate elements?|2|List~Set~ArrayList~Queue|Set|v1
+TRUE_FALSE|Q5|The main method is the usual entry point of a Java application|1|True~False|true|v1
+SINGLE|Q6|Which keyword prevents a class from being inherited?|2|static~final~private~void|final|v1
